@@ -1,0 +1,12 @@
+{
+  "name": "online-voting-system",
+  "version": "1.0.0",
+  "description": "This repository contains a minimal demo Online Voting System: - Frontend: React - Backend: Spring Boot (Java) - Database: MySQL - Docker Compose for local/full-stack deployment - CI/CD examples: GitHub Actions workflow and Jenkinsfile",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
